@@ -48,9 +48,9 @@
   <br>
   <br>
 
-  <img src="https://mamanyosquad.github.io/assets/images/logo/MamaNyoAnniv/MamaNyo_5anniv.png" width="380px">
+  <img src="https://mamanyosquad.github.io/assets/images/logo/MamaNyoAnniv/MamaNyo_6anniv.png" width="380px">
   
-  ### *5 Years of Prismatic Legacy, and Beyond*
+  ### *PRISM 6 and a Nyo: Ushering for a Prismatic Tomorrow*
 
   <br>
   <br>
