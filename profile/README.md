@@ -1,6 +1,6 @@
 <div align="center">
 
-  ![Meet the Venus 5: Nyotengu, Helena, Luna, Misaki, Elise](img/venus5_win.png)
+  ![Meet the Venus 5: Nyotengu, Helena, Luna, Misaki, Elise](md_files/venus5_win.png)
 
   <!-- ### _Enter the universe through the eyes of the Tengu! 💕_ -->
 
@@ -17,7 +17,7 @@
 
   ## The SquadMates
   
-  <img src="img/AgaChuu.png" width="285px">
+  <img src="md_files/AgaChuu.png" width="285px">
 
   #### Aga-chuu, G.Mgr
 
@@ -25,7 +25,7 @@
 
   <br>
   
-  <img src="img/Ortega082.png" width="285px">
+  <img src="md_files/Ortega082.png" width="285px">
 
   #### Emmannuel Ortega, SocWeb Mgr
 
@@ -33,7 +33,7 @@
 
   <br>
 
-  ## Our Main Projects
+  ## Main Projects
 
   [![MamaNyoSquad/mamanyosquad.github.io](https://svg.bookmark.style/api?url=https://github.com/MamaNyoSquad/mamanyosquad.github.io&mode=dark&style=vertical)](https://github.com/MamaNyoSquad/mamanyosquad.github.io)
 
@@ -45,6 +45,10 @@
 
   [![MamaNyoSquad/MamaNyoVotesPH](https://svg.bookmark.style/api?url=https://github.com/MamaNyoSquad/MamaNyoVotesPH&mode=dark&style=horizontal)](https://github.com/MamaNyoSquad/MamaNyoVotesPH)
 
+  ### R&D
+
+  [![MamaNyoSquad/mamanyosquad-preview](https://svg.bookmark.style/api?url=https://github.com/MamaNyoSquad/mamanyosquad-preview&mode=dark&style=horizontal)](https://github.com/MamaNyoSquad/mamanyosquad-preview)
+
   <br>
   <br>
 
@@ -55,6 +59,6 @@
   <br>
   <br>
 
-  ©2020 #MamaNyoSquad&ensp;&bull;&ensp;a proud brand of tbmassoc
+  ©2020 #MamaNyoSquad&ensp;&bull;&ensp;[a proud brand of tbmassoc](https://tbmassoc.github.io)
 
 </div>
