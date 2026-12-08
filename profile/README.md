@@ -41,11 +41,11 @@
 
   ### Side Projects
 
-  [![MamaNyoSquad/MamaNyoLive](https://svg.bookmark.style/api?url=https://github.com/MamaNyoSquad/MamaNyoLive&mode=dark&style=horizontal)](https://github.com/MamaNyoSquad/MamaNyoLive)
-
   [![MamaNyoSquad/MamaNyoVotesPH](https://svg.bookmark.style/api?url=https://github.com/MamaNyoSquad/MamaNyoVotesPH&mode=dark&style=horizontal)](https://github.com/MamaNyoSquad/MamaNyoVotesPH)
 
   ### R&D
+
+  [![MamaNyoSquad/MamaNyoLive](https://svg.bookmark.style/api?url=https://github.com/MamaNyoSquad/MamaNyoLive&mode=dark&style=horizontal)](https://github.com/MamaNyoSquad/MamaNyoLive)
 
   [![MamaNyoSquad/mamanyosquad-preview](https://svg.bookmark.style/api?url=https://github.com/MamaNyoSquad/mamanyosquad-preview&mode=dark&style=horizontal)](https://github.com/MamaNyoSquad/mamanyosquad-preview)
 
